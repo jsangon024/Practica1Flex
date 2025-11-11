@@ -1,0 +1,47 @@
+*{box-sizing: border-box;
+    color: gray;
+    font-family: lobster,sans-serif;
+}
+
+body{
+    margin: 0 auto;
+    width: 80%;
+}
+
+
+
+header{
+    text-align: center;  
+    border-bottom: 1px solid;
+    margin-bottom: 2%;
+    h4{
+        margin-top: -1.5%;
+    };
+    
+}
+div.content_wrapper{
+    display: flex;
+
+    nav{
+        flex: 1;
+        div{
+            margin-top: 10%;
+            padding-left: 7%
+        }
+    };
+    main{
+        flex:5;
+        border: 1px solid;
+
+    };
+    article{
+        flex:2;
+        border: 1px solid;
+    }
+
+}
+
+
+img{
+max-width: 80%;
+}
